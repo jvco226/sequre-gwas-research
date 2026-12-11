@@ -1,0 +1,282 @@
+[T] parse = 4.0
+[T] typecheck = 11.9
+[T] translate = 0.981
+[T]   ir pass    : core-pipeline-lowering = 0.102
+[T]   ir pass    : core-imperative-for-lowering = 0.116
+[T]   ir pass    : core-async-for-lowering = 0.103
+[T]   ir pass    : core-await-lowering = 0.103
+[T]   ir pass    : sequre-mhe-opt = 0.441
+[T]   ir pass    : sequre-mhe-opt = 0.160
+[T]   ir pass    : sequre-expressiveness-transformation = 1.896
+[T]   ir pass    : sequre-expressiveness-transformation = 0.188
+[T]   ir pass    : core-parallel-openmp = 1.466
+[T] compile = 13.535
+[T] llvm/opt1 = 0.574
+[T] llvm/gpu = 3.109
+[T] llvm/jitlink = 23.274
+./sock.9004:	Could not connect: No such file or directory
+MPC config:
+	MPC Galois field / Z_(2^k) ring size: 174 bits
+	TLS=ON
+	Secure PRG=ON
+CP2: NOTE! PRNG streams not securrely seeded yet. Waiting for global seed exchange...
+./sock.9002:	Connected.
+./sock.9005:	Connected.
+./sock.9008:	Channel open: awaiting connection ...
+./sock.9009:	Channel open: awaiting connection ...
+CP2:	Secure seed exchange complete.
+CP2: PRNG streams securely seeded with cryptographically random bytes.
+CP2:	MPC initialized
+CP2:	Setting up default MHE setup ...
+CP2:	MHE collective initialization ...
+CP2:	MHE generating public key ...
+CP2:	MHE generating relinearization key ...
+CP2:	MHE generating rotation keys ... 
+CP2:	MHE initialized.
+SHARE TAMPER EXPERIMENT: CP2 changed one internal phenotype share by encoded +1.0 at global index 32
+BEHAVIOR STUDY: protocol-following baseline at CP2; 4 data parties, 32 individuals per data party
+CP2:	PCA powers iteration 1/2 bytes sent: 1948784
+CP2:	PCA powers iteration 2/2 bytes sent: 372816
+CP2:	Selected 2 eigenvectors.
+CP2:	GWAS PSA bytes sent: 3284672
+CP2:	Computed GWAS associations.
+CP2:	GWAS CA bytes sent: 3125736
+
+CP2:	MPC GWAS without normalization for shape [128, 256] took 12.9682s
+
+CP2:	MPC GWAS without normalization for shape [128, 256] Statistics at CP2:
+--------------------------
+Secure additions: 146 at CP2.
+Secure subtractions: 1050 at CP2.
+Secure multiplications: 2979 at CP2.
+Secure matrix multiplications: 167 at CP2.
+Secure matrix multiplication complexity: 0 at CP2.
+Secure pows: 0 at CP2.
+Secure bootstraps: 0 at CP2.
+Secure rescales: 0 at CP2.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP2.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP2
+Total bytes sent from CP2: 6410408.
+Total send requests from CP2: 20940.
+Total receive requests from CP2: 20942.
+Total communication rounds at CP2: 10470.
+Beaver partitions: 7150 at CP2.
+Beaver reconstructs: 4378 at CP2.
+FP truncations: 3193 at CP2.
+CP2:	Done
+MPC config:
+	MPC Galois field / Z_(2^k) ring size: 174 bits
+	TLS=ON
+	Secure PRG=ON
+CP0: NOTE! PRNG streams not securrely seeded yet. Waiting for global seed exchange...
+./sock.9001:	Channel open: awaiting connection ...
+./sock.9002:	Channel open: awaiting connection ...
+./sock.9003:	Channel open: awaiting connection ...
+./sock.9004:	Channel open: awaiting connection ...
+CP0:	Secure seed exchange complete.
+CP0: PRNG streams securely seeded with cryptographically random bytes.
+CP0:	MPC initialized
+CP0:	Setting up default MHE setup ...
+CP0:	MHE collective initialization ...
+CP0:	MHE generating public key ...
+CP0:	MHE generating relinearization key ...
+CP0:	MHE generating rotation keys ... 
+CP0:	MHE initialized.
+BEHAVIOR STUDY: protocol-following baseline at CP0; 4 data parties, 32 individuals per data party
+CP0:	PCA powers iteration 1/2 bytes sent: 553936
+CP0:	PCA powers iteration 2/2 bytes sent: 553936
+CP0:	Selected 2 eigenvectors.
+CP0:	GWAS PSA bytes sent: 2797680
+CP0:	Computed GWAS associations.
+CP0:	GWAS CA bytes sent: 6500208
+
+CP0:	MPC GWAS without normalization for shape [128, 256] took 12.9642s
+
+CP0:	MPC GWAS without normalization for shape [128, 256] Statistics at CP0:
+--------------------------
+Secure additions: 146 at CP0.
+Secure subtractions: 1050 at CP0.
+Secure multiplications: 2979 at CP0.
+Secure matrix multiplications: 167 at CP0.
+Secure matrix multiplication complexity: 0 at CP0.
+Secure pows: 0 at CP0.
+Secure bootstraps: 0 at CP0.
+Secure rescales: 0 at CP0.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP0.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP0
+Total bytes sent from CP0: 9297888.
+Total send requests from CP0: 24582.
+Total receive requests from CP0: 0.
+Total communication rounds at CP0: 0.
+Beaver partitions: 7150 at CP0.
+Beaver reconstructs: 4378 at CP0.
+FP truncations: 3193 at CP0.
+CP0:	Done
+MPC config:
+	MPC Galois field / Z_(2^k) ring size: 174 bits
+	TLS=ON
+	Secure PRG=ON
+CP3: NOTE! PRNG streams not securrely seeded yet. Waiting for global seed exchange...
+./sock.9003:	Connected.
+./sock.9006:	Connected.
+./sock.9008:	Connected.
+./sock.9010:	Channel open: awaiting connection ...
+CP3:	Secure seed exchange complete.
+CP3: PRNG streams securely seeded with cryptographically random bytes.
+CP3:	MPC initialized
+CP3:	Setting up default MHE setup ...
+CP3:	MHE collective initialization ...
+CP3:	MHE generating public key ...
+CP3:	MHE generating relinearization key ...
+CP3:	MHE generating rotation keys ... 
+CP3:	MHE initialized.
+BEHAVIOR STUDY: protocol-following baseline at CP3; 4 data parties, 32 individuals per data party
+CP3:	PCA powers iteration 1/2 bytes sent: 1948784
+CP3:	PCA powers iteration 2/2 bytes sent: 372816
+CP3:	Selected 2 eigenvectors.
+CP3:	GWAS PSA bytes sent: 3284672
+CP3:	Computed GWAS associations.
+CP3:	GWAS CA bytes sent: 3125736
+
+CP3:	MPC GWAS without normalization for shape [128, 256] took 12.9729s
+
+CP3:	MPC GWAS without normalization for shape [128, 256] Statistics at CP3:
+--------------------------
+Secure additions: 146 at CP3.
+Secure subtractions: 1050 at CP3.
+Secure multiplications: 2979 at CP3.
+Secure matrix multiplications: 167 at CP3.
+Secure matrix multiplication complexity: 0 at CP3.
+Secure pows: 0 at CP3.
+Secure bootstraps: 0 at CP3.
+Secure rescales: 0 at CP3.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP3.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP3
+Total bytes sent from CP3: 6410408.
+Total send requests from CP3: 20940.
+Total receive requests from CP3: 20942.
+Total communication rounds at CP3: 10470.
+Beaver partitions: 7150 at CP3.
+Beaver reconstructs: 4378 at CP3.
+FP truncations: 3193 at CP3.
+CP3:	Done
+MPC config:
+	MPC Galois field / Z_(2^k) ring size: 174 bits
+	TLS=ON
+	Secure PRG=ON
+CP1: NOTE! PRNG streams not securrely seeded yet. Waiting for global seed exchange...
+./sock.9001:	Connected.
+./sock.9005:	Channel open: awaiting connection ...
+./sock.9006:	Channel open: awaiting connection ...
+./sock.9007:	Channel open: awaiting connection ...
+CP1:	Secure seed exchange complete.
+CP1: PRNG streams securely seeded with cryptographically random bytes.
+CP1:	MPC initialized
+CP1:	Setting up default MHE setup ...
+CP1:	MHE collective initialization ...
+CP1:	MHE generating public key ...
+CP1:	MHE generating relinearization key ...
+CP1:	MHE generating rotation keys ... 
+CP1:	MHE initialized.
+BEHAVIOR STUDY: protocol-following baseline at CP1; 4 data parties, 32 individuals per data party
+CP1:	PCA powers iteration 1/2 bytes sent: 5846352
+CP1:	PCA powers iteration 2/2 bytes sent: 1118448
+CP1:	Selected 2 eigenvectors.
+CP1:	GWAS PSA bytes sent: 9854016
+CP1:	Computed GWAS associations.
+CP1:	GWAS CA bytes sent: 9377208
+
+CP1:	MPC GWAS without normalization for shape [128, 256] took 12.9801s
+
+CP1:	MPC GWAS without normalization for shape [128, 256] Statistics at CP1:
+--------------------------
+Secure additions: 146 at CP1.
+Secure subtractions: 1050 at CP1.
+Secure multiplications: 2979 at CP1.
+Secure matrix multiplications: 167 at CP1.
+Secure matrix multiplication complexity: 0 at CP1.
+Secure pows: 0 at CP1.
+Secure bootstraps: 0 at CP1.
+Secure rescales: 0 at CP1.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP1.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP1
+Total bytes sent from CP1: 19231224.
+Total send requests from CP1: 62820.
+Total receive requests from CP1: 87404.
+Total communication rounds at CP1: 10470.
+Beaver partitions: 7150 at CP1.
+Beaver reconstructs: 4378 at CP1.
+FP truncations: 3193 at CP1.
+CP1:	Done
+MPC config:
+	MPC Galois field / Z_(2^k) ring size: 174 bits
+	TLS=ON
+	Secure PRG=ON
+CP4: NOTE! PRNG streams not securrely seeded yet. Waiting for global seed exchange...
+./sock.9004:	Retrying ...
+./sock.9004:	Connected.
+./sock.9007:	Connected.
+./sock.9009:	Connected.
+./sock.9010:	Connected.
+CP4:	Secure seed exchange complete.
+CP4: PRNG streams securely seeded with cryptographically random bytes.
+CP4:	MPC initialized
+CP4:	Setting up default MHE setup ...
+CP4:	MHE collective initialization ...
+CP4:	MHE generating public key ...
+CP4:	MHE generating relinearization key ...
+CP4:	MHE generating rotation keys ... 
+CP4:	MHE initialized.
+BEHAVIOR STUDY: protocol-following baseline at CP4; 4 data parties, 32 individuals per data party
+CP4:	PCA powers iteration 1/2 bytes sent: 1948784
+CP4:	PCA powers iteration 2/2 bytes sent: 372816
+CP4:	Selected 2 eigenvectors.
+CP4:	GWAS PSA bytes sent: 3284672
+CP4:	Computed GWAS associations.
+CP4:	GWAS CA bytes sent: 3125736
+
+CP4:	MPC GWAS without normalization for shape [128, 256] took 12.9843s
+
+CP4:	MPC GWAS without normalization for shape [128, 256] Statistics at CP4:
+--------------------------
+Secure additions: 146 at CP4.
+Secure subtractions: 1050 at CP4.
+Secure multiplications: 2979 at CP4.
+Secure matrix multiplications: 167 at CP4.
+Secure matrix multiplication complexity: 0 at CP4.
+Secure pows: 0 at CP4.
+Secure bootstraps: 0 at CP4.
+Secure rescales: 0 at CP4.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP4.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP4
+Total bytes sent from CP4: 6410408.
+Total send requests from CP4: 20940.
+Total receive requests from CP4: 20942.
+Total communication rounds at CP4: 10470.
+Beaver partitions: 7150 at CP4.
+Beaver reconstructs: 4378 at CP4.
+FP truncations: 3193 at CP4.
+CP4:	Done
+	Command being timed: "sequre run scripts/invoke.codon run-benchmarks --local --gwas-without-norm"
+	User time (seconds): 344.83
+	System time (seconds): 85.42
+	Percent of CPU this job got: 230%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:06.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 9611336
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 271107
+	Minor (reclaiming a frame) page faults: 7801650
+	Voluntary context switches: 811063
+	Involuntary context switches: 16838029
+	Swaps: 0
+	File system inputs: 2972832
+	File system outputs: 88
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,11 @@
+Sequre commit: a97b9d6bb92dd1be242e0fea2949e879f5701e8f
+Architecture: x86_64
+Kernel: 6.18.33.2-microsoft-standard-WSL2
+Execution environment: WSL2
+AVX-512 exposed: yes
+Sequre alignment workaround:
+  LD_PRELOAD=/home/court/.sequre/lib/sequre_align64.so
+
+Reason:
+Codon-generated Lattiseq GaussianSampler crashed on an AVX-512
+vmovaps ZMM store without Sequre's align64 allocation shim.

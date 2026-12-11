@@ -1,0 +1,8 @@
+individuals_per_party = 64
+number_of_snps = 256
+number_of_covariates = 2
+pca_components = 2
+pca_oversampling = 2
+pca_power_iterations = 2
+# data_dir = data/lung
+data_dir = random

@@ -1,0 +1,7 @@
+SNPs_changed=256
+mean_abs_diff=0.027218722426171876
+max_abs_diff=0.10812630000000001
+SNP101_control_assoc=0.420981
+SNP101_tampered_assoc=0.410175
+SNP101_control_rank=1
+SNP101_tampered_rank=1

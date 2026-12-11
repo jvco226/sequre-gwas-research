@@ -1,0 +1,344 @@
+[T] parse = 4.2
+[T] typecheck = 11.7
+[T] translate = 0.964
+[T]   ir pass    : core-pipeline-lowering = 0.101
+[T]   ir pass    : core-imperative-for-lowering = 0.118
+[T]   ir pass    : core-async-for-lowering = 0.102
+[T]   ir pass    : core-await-lowering = 0.101
+[T]   ir pass    : sequre-mhe-opt = 0.452
+[T]   ir pass    : sequre-mhe-opt = 0.162
+[T]   ir pass    : sequre-expressiveness-transformation = 1.888
+[T]   ir pass    : sequre-expressiveness-transformation = 0.194
+[T]   ir pass    : core-parallel-openmp = 1.520
+[T] compile = 13.648
+[T] llvm/opt1 = 0.573
+[T] llvm/gpu = 3.134
+[T] llvm/jitlink = 22.718
+./sock.9002:	Could not connect: No such file or directory
+MPC config:
+	MPC Galois field / Z_(2^k) ring size: 174 bits
+	TLS=ON
+	Secure PRG=ON
+CP1: NOTE! PRNG streams not securrely seeded yet. Waiting for global seed exchange...
+./sock.9001:	Connected.
+./sock.9003:	Channel open: awaiting connection ...
+CP1:	Secure seed exchange complete.
+CP1: PRNG streams securely seeded with cryptographically random bytes.
+CP1:	MPC initialized
+CP1:	Setting up default MHE setup ...
+CP1:	MHE collective initialization ...
+CP1:	MHE generating public key ...
+CP1:	MHE generating relinearization key ...
+CP1:	MHE generating rotation keys ... 
+CP1:	MHE initialized.
+CP1:	PCA powers iteration 1/2 bytes sent: 0
+CP1:	PCA powers iteration 2/2 bytes sent: 0
+CP1:	Selected 2 eigenvectors.
+CP1:	GWAS PSA bytes sent: 0
+CP1:	Computed GWAS associations.
+CP1:	GWAS CA bytes sent: 0
+
+CP1:	Raw GWAS without normalization for shape (128, 256) took 0.0592358s
+
+CP1:	Raw GWAS without normalization for shape (128, 256) Statistics at CP1:
+--------------------------
+Secure additions: 0 at CP1.
+Secure subtractions: 0 at CP1.
+Secure multiplications: 0 at CP1.
+Secure matrix multiplications: 0 at CP1.
+Secure matrix multiplication complexity: 0 at CP1.
+Secure pows: 0 at CP1.
+Secure bootstraps: 0 at CP1.
+Secure rescales: 0 at CP1.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP1.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP1
+Total bytes sent from CP1: 0.
+Total send requests from CP1: 0.
+Total receive requests from CP1: 2.
+Total communication rounds at CP1: 0.
+Beaver partitions: 0 at CP1.
+Beaver reconstructs: 0 at CP1.
+FP truncations: 0 at CP1.
+CP1:	PCA powers iteration 1/2 bytes sent: 76861514
+CP1:	PCA powers iteration 2/2 bytes sent: 82104702
+CP1:	Selected 2 eigenvectors.
+CP1:	GWAS PSA bytes sent: 244449511
+CP1:	Computed GWAS associations.
+CP1:	GWAS CA bytes sent: 132114534
+
+CP1	MHE GWAS without normalization for shape (128, 256) took 335.084s
+
+CP1	MHE GWAS without normalization for shape (128, 256) Statistics at CP1:
+--------------------------
+Secure additions: 155 at CP1.
+Secure subtractions: 1099 at CP1.
+Secure multiplications: 3125 at CP1.
+Secure matrix multiplications: 174 at CP1.
+Secure matrix multiplication complexity: 0 at CP1.
+Secure pows: 0 at CP1.
+Secure bootstraps: 79 at CP1.
+Secure rescales: 455 at CP1.
+Secure MHE -> MPC switches (ciphertexts count): 29 at CP1.
+Secure MPC -> MHE switches (ciphertexts count): 27 at CP1
+Total bytes sent from CP1: 376564045.
+Total send requests from CP1: 23262.
+Total receive requests from CP1: 48864.
+Total communication rounds at CP1: 10921.
+Beaver partitions: 7461 at CP1.
+Beaver reconstructs: 4563 at CP1.
+FP truncations: 3319 at CP1.
+CP1:	PCA powers iteration 1/2 bytes sent: 1948784
+CP1:	PCA powers iteration 2/2 bytes sent: 372816
+CP1:	Selected 2 eigenvectors.
+CP1:	GWAS PSA bytes sent: 3470640
+CP1:	Computed GWAS associations.
+CP1:	GWAS CA bytes sent: 3162744
+
+CP1:	MPC GWAS without normalization for shape [128, 256] took 3.12575s
+
+CP1:	MPC GWAS without normalization for shape [128, 256] Statistics at CP1:
+--------------------------
+Secure additions: 152 at CP1.
+Secure subtractions: 1100 at CP1.
+Secure multiplications: 3119 at CP1.
+Secure matrix multiplications: 175 at CP1.
+Secure matrix multiplication complexity: 0 at CP1.
+Secure pows: 0 at CP1.
+Secure bootstraps: 0 at CP1.
+Secure rescales: 0 at CP1.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP1.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP1
+Total bytes sent from CP1: 6633384.
+Total send requests from CP1: 21924.
+Total receive requests from CP1: 47664.
+Total communication rounds at CP1: 10962.
+Beaver partitions: 7486 at CP1.
+Beaver reconstructs: 4584 at CP1.
+FP truncations: 3343 at CP1.
+CP1:	Done
+MPC config:
+	MPC Galois field / Z_(2^k) ring size: 174 bits
+	TLS=ON
+	Secure PRG=ON
+CP0: NOTE! PRNG streams not securrely seeded yet. Waiting for global seed exchange...
+./sock.9001:	Channel open: awaiting connection ...
+./sock.9002:	Channel open: awaiting connection ...
+CP0:	Secure seed exchange complete.
+CP0: PRNG streams securely seeded with cryptographically random bytes.
+CP0:	MPC initialized
+CP0:	Setting up default MHE setup ...
+CP0:	MHE collective initialization ...
+CP0:	MHE generating public key ...
+CP0:	MHE generating relinearization key ...
+CP0:	MHE generating rotation keys ... 
+CP0:	MHE initialized.
+CP0:	PCA powers iteration 1/2 bytes sent: 0
+CP0:	PCA powers iteration 2/2 bytes sent: 0
+CP0:	Selected 2 eigenvectors.
+CP0:	GWAS PSA bytes sent: 0
+CP0:	Computed GWAS associations.
+CP0:	GWAS CA bytes sent: 0
+
+CP0:	Raw GWAS without normalization for shape (128, 256) took 0.102356s
+
+CP0:	Raw GWAS without normalization for shape (128, 256) Statistics at CP0:
+--------------------------
+Secure additions: 0 at CP0.
+Secure subtractions: 0 at CP0.
+Secure multiplications: 0 at CP0.
+Secure matrix multiplications: 0 at CP0.
+Secure matrix multiplication complexity: 0 at CP0.
+Secure pows: 0 at CP0.
+Secure bootstraps: 0 at CP0.
+Secure rescales: 0 at CP0.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP0.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP0
+Total bytes sent from CP0: 0.
+Total send requests from CP0: 0.
+Total receive requests from CP0: 0.
+Total communication rounds at CP0: 0.
+Beaver partitions: 0 at CP0.
+Beaver reconstructs: 0 at CP0.
+FP truncations: 0 at CP0.
+CP0:	PCA powers iteration 1/2 bytes sent: 425648
+CP0:	PCA powers iteration 2/2 bytes sent: 425648
+CP0:	Selected 2 eigenvectors.
+CP0:	GWAS PSA bytes sent: 2554744
+CP0:	Computed GWAS associations.
+CP0:	GWAS CA bytes sent: 3534024
+
+CP0	MHE GWAS without normalization for shape (128, 256) took 334.808s
+
+CP0	MHE GWAS without normalization for shape (128, 256) Statistics at CP0:
+--------------------------
+Secure additions: 153 at CP0.
+Secure subtractions: 1095 at CP0.
+Secure multiplications: 3116 at CP0.
+Secure matrix multiplications: 161 at CP0.
+Secure matrix multiplication complexity: 0 at CP0.
+Secure pows: 0 at CP0.
+Secure bootstraps: 0 at CP0.
+Secure rescales: 0 at CP0.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP0.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP0
+Total bytes sent from CP0: 6088768.
+Total send requests from CP0: 25600.
+Total receive requests from CP0: 0.
+Total communication rounds at CP0: 0.
+Beaver partitions: 7461 at CP0.
+Beaver reconstructs: 4563 at CP0.
+FP truncations: 3319 at CP0.
+CP0:	PCA powers iteration 1/2 bytes sent: 536528
+CP0:	PCA powers iteration 2/2 bytes sent: 536528
+CP0:	Selected 2 eigenvectors.
+CP0:	GWAS PSA bytes sent: 2882584
+CP0:	Computed GWAS associations.
+CP0:	GWAS CA bytes sent: 6131232
+
+CP0:	MPC GWAS without normalization for shape [128, 256] took 3.62354s
+
+CP0:	MPC GWAS without normalization for shape [128, 256] Statistics at CP0:
+--------------------------
+Secure additions: 152 at CP0.
+Secure subtractions: 1100 at CP0.
+Secure multiplications: 3119 at CP0.
+Secure matrix multiplications: 175 at CP0.
+Secure matrix multiplication complexity: 0 at CP0.
+Secure pows: 0 at CP0.
+Secure bootstraps: 0 at CP0.
+Secure rescales: 0 at CP0.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP0.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP0
+Total bytes sent from CP0: 9013816.
+Total send requests from CP0: 25738.
+Total receive requests from CP0: 0.
+Total communication rounds at CP0: 0.
+Beaver partitions: 7486 at CP0.
+Beaver reconstructs: 4584 at CP0.
+FP truncations: 3343 at CP0.
+CP0:	Done
+MPC config:
+	MPC Galois field / Z_(2^k) ring size: 174 bits
+	TLS=ON
+	Secure PRG=ON
+CP2: NOTE! PRNG streams not securrely seeded yet. Waiting for global seed exchange...
+./sock.9002:	Retrying ...
+./sock.9002:	Connected.
+./sock.9003:	Connected.
+CP2:	Secure seed exchange complete.
+CP2: PRNG streams securely seeded with cryptographically random bytes.
+CP2:	MPC initialized
+CP2:	Setting up default MHE setup ...
+CP2:	MHE collective initialization ...
+CP2:	MHE generating public key ...
+CP2:	MHE generating relinearization key ...
+CP2:	MHE generating rotation keys ... 
+CP2:	MHE initialized.
+CP2:	PCA powers iteration 1/2 bytes sent: 0
+CP2:	PCA powers iteration 2/2 bytes sent: 0
+CP2:	Selected 2 eigenvectors.
+CP2:	GWAS PSA bytes sent: 0
+CP2:	Computed GWAS associations.
+CP2:	GWAS CA bytes sent: 0
+
+CP2:	Raw GWAS without normalization for shape (128, 256) took 0.0838344s
+
+CP2:	Raw GWAS without normalization for shape (128, 256) Statistics at CP2:
+--------------------------
+Secure additions: 0 at CP2.
+Secure subtractions: 0 at CP2.
+Secure multiplications: 0 at CP2.
+Secure matrix multiplications: 0 at CP2.
+Secure matrix multiplication complexity: 0 at CP2.
+Secure pows: 0 at CP2.
+Secure bootstraps: 0 at CP2.
+Secure rescales: 0 at CP2.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP2.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP2
+Total bytes sent from CP2: 0.
+Total send requests from CP2: 0.
+Total receive requests from CP2: 2.
+Total communication rounds at CP2: 0.
+Beaver partitions: 0 at CP2.
+Beaver reconstructs: 0 at CP2.
+FP truncations: 0 at CP2.
+CP2:	PCA powers iteration 1/2 bytes sent: 76861514
+CP2:	PCA powers iteration 2/2 bytes sent: 82104702
+CP2:	Selected 2 eigenvectors.
+CP2:	GWAS PSA bytes sent: 244449511
+CP2:	Computed GWAS associations.
+CP2:	GWAS CA bytes sent: 132114534
+
+CP2	MHE GWAS without normalization for shape (128, 256) took 335.077s
+
+CP2	MHE GWAS without normalization for shape (128, 256) Statistics at CP2:
+--------------------------
+Secure additions: 155 at CP2.
+Secure subtractions: 1099 at CP2.
+Secure multiplications: 3125 at CP2.
+Secure matrix multiplications: 174 at CP2.
+Secure matrix multiplication complexity: 0 at CP2.
+Secure pows: 0 at CP2.
+Secure bootstraps: 79 at CP2.
+Secure rescales: 455 at CP2.
+Secure MHE -> MPC switches (ciphertexts count): 29 at CP2.
+Secure MPC -> MHE switches (ciphertexts count): 27 at CP2
+Total bytes sent from CP2: 376564045.
+Total send requests from CP2: 23262.
+Total receive requests from CP2: 23264.
+Total communication rounds at CP2: 10921.
+Beaver partitions: 7461 at CP2.
+Beaver reconstructs: 4563 at CP2.
+FP truncations: 3319 at CP2.
+CP2:	PCA powers iteration 1/2 bytes sent: 1948784
+CP2:	PCA powers iteration 2/2 bytes sent: 372816
+CP2:	Selected 2 eigenvectors.
+CP2:	GWAS PSA bytes sent: 3470640
+CP2:	Computed GWAS associations.
+CP2:	GWAS CA bytes sent: 3162744
+
+CP2:	MPC GWAS without normalization for shape [128, 256] took 3.12379s
+
+CP2:	MPC GWAS without normalization for shape [128, 256] Statistics at CP2:
+--------------------------
+Secure additions: 152 at CP2.
+Secure subtractions: 1100 at CP2.
+Secure multiplications: 3119 at CP2.
+Secure matrix multiplications: 175 at CP2.
+Secure matrix multiplication complexity: 0 at CP2.
+Secure pows: 0 at CP2.
+Secure bootstraps: 0 at CP2.
+Secure rescales: 0 at CP2.
+Secure MHE -> MPC switches (ciphertexts count): 0 at CP2.
+Secure MPC -> MHE switches (ciphertexts count): 0 at CP2
+Total bytes sent from CP2: 6633384.
+Total send requests from CP2: 21924.
+Total receive requests from CP2: 21926.
+Total communication rounds at CP2: 10962.
+Beaver partitions: 7486 at CP2.
+Beaver reconstructs: 4584 at CP2.
+FP truncations: 3343 at CP2.
+CP2:	Done
+	Command being timed: "sequre run scripts/invoke.codon run-benchmarks --local --gwas-without-norm"
+	User time (seconds): 2056.19
+	System time (seconds): 132.87
+	Percent of CPU this job got: 504%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:14.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 10184480
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 5803900
+	Voluntary context switches: 806393
+	Involuntary context switches: 21564422
+	Swaps: 0
+	File system inputs: 152
+	File system outputs: 112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
