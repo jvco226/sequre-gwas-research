@@ -1,4 +1,4 @@
-# # Sequre MPC-GWAS Research
+# Sequre MPC-GWAS Research
 
 This repository contains two reduced-scale, synthetic-data experiments using the Sequre secure-computation framework.
 
